@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){long long a,b;char op;if(scanf("%lld%lld %c",&a,&b,&op)!=3)return 1;switch(op){case '+':printf("%lld\n",a+b);break;case '-':printf("%lld\n",a-b);break;case '*':printf("%lld\n",a*b);break;case '/':if(!b){puts("undefined");return 1;}printf("%lld\n",a/b);break;case '%':if(!b){puts("undefined");return 1;}printf("%lld\n",a%b);break;default:puts("Invalid operator");return 1;}return 0;}
